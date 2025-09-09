@@ -21,9 +21,9 @@ export default function SeoContent() {
 
           <h2 className="text-lg leading-relaxed">
             Great design isn’t just about looks, it’s about function, flow, and
-            foresight. As a UI UX agency, we blend behavioural science, design
-            thinking, and technology to craft experiences that feel effortless
-            yet powerful.
+            foresight. As it is a UI UX agency, we blend behavioural science,
+            design thinking, and technology to craft experiences that feel
+            effortless yet powerful.
             <br />
             <br />A leading UI UX studio and UI UX agency in India, we redefine
             how users interact with technology. Some say we’re the best UI UX
